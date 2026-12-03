@@ -1,0 +1,17 @@
+{
+  "name": "dibrova-demo",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "next dev -p 3427",
+    "build": "next build",
+    "start": "npx serve out -l 3428"
+  },
+  "dependencies": {
+    "embla-carousel-react": "^8.6.0",
+    "motion": "^12.43.0",
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
